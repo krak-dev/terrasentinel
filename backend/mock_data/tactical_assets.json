@@ -1,0 +1,14 @@
+{
+  "rangers": [
+    { "id": "R1", "name": "Ranger Unit Alpha", "lat": 7.51, "lng": 1.92, "status": "active" },
+    { "id": "R2", "name": "Ranger Unit Bravo", "lat": 7.38, "lng": 1.81, "status": "active" },
+    { "id": "R3", "name": "Ranger Unit Charlie", "lat": 7.62, "lng": 2.01, "status": "standby" },
+    { "id": "R4", "name": "Ranger Unit Delta", "lat": 7.29, "lng": 1.75, "status": "active" },
+    { "id": "R5", "name": "Ranger Unit Echo", "lat": 7.55, "lng": 1.88, "status": "standby" }
+  ],
+  "drones": [
+    { "id": "D1", "name": "Drone Sentinel-1", "lat": 7.44, "lng": 1.86, "status": "airborne" },
+    { "id": "D2", "name": "Drone Sentinel-2", "lat": 7.33, "lng": 1.79, "status": "airborne" },
+    { "id": "D3", "name": "Drone Sentinel-3", "lat": 7.58, "lng": 1.95, "status": "charging" }
+  ]
+}

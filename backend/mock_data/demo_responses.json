@@ -1,0 +1,16 @@
+[
+  {
+    "anomaly_id": "demo-001",
+    "coordinates": [7.432, 1.872],
+    "risk_score": 78,
+    "confidence_metric": 0.91,
+    "verified_cause": "Anthropogenic brush fire expanding into protected corridor",
+    "intervention_steps": [
+      "Deploy aerial thermal monitoring within 6 hours",
+      "Alert ranger units at stations N4 and N7",
+      "Issue wildlife displacement advisory for Loxodonta africana population"
+    ],
+    "chain_of_thought": "Agent 1 detected brightness spike of 342K at 07.43N 01.87E. Cross-referencing with NDVI delta of -0.34 suggests rapid vegetation loss. ChromaDB retrieval matched 2019 corridor fire event. Agent 2 hypothesis: seasonal burn escaped containment. Adversarial check: confidence elevated due to frp > 28 corroborating thermal signature.",
+    "severity": "critical"
+  }
+]

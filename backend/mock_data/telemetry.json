@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2024-11-01T14:23:00Z",
+    "lat": 7.432, "lng": 1.872,
+    "audio_anomaly_score": 0.87,
+    "ndvi_delta": -0.34,
+    "species_flag": "Loxodonta africana",
+    "brightness": 342.1,
+    "frp": 28.4,
+    "confidence": "high"
+  }
+]
